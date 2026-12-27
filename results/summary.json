@@ -1,0 +1,69 @@
+{
+  "n_adverts": 5301,
+  "n_homes": 3581,
+  "n_areas": 59,
+  "first_update": "2020-03-06",
+  "last_update": "2023-02-22",
+  "median_rent": 22000.0,
+  "median_sqft": 1250.0,
+  "n_mapped": 3443,
+  "variance": {
+    "r2_home_only": 0.806626741428344,
+    "r2_area_only": 0.7054138422385285,
+    "r2_both": 0.9041600106795882,
+    "area_adds_after_home": 0.09753326925124417,
+    "home_adds_after_area": 0.19874616844105963,
+    "shapley_home": 0.5026864549347018,
+    "shapley_area": 0.40147355574488636
+  },
+  "robustness": {
+    "all_adverts": {
+      "r2_home_only": 0.7741711489340066,
+      "r2_area_only": 0.6992334659505592,
+      "r2_both": 0.8804226540542085,
+      "area_adds_after_home": 0.10625150512020187,
+      "home_adds_after_area": 0.18118918810364926,
+      "shapley_home": 0.477680168518828,
+      "shapley_area": 0.4027424855353806
+    },
+    "last_12_months": {
+      "r2_home_only": 0.8081622803828683,
+      "r2_area_only": 0.697559884112416,
+      "r2_both": 0.9038505508877521,
+      "area_adds_after_home": 0.09568827050488382,
+      "home_adds_after_area": 0.20629066677533614,
+      "shapley_home": 0.5072264735791022,
+      "shapley_area": 0.3966240773086499
+    },
+    "without_diplomatic_zone": {
+      "r2_home_only": 0.7464089070621804,
+      "r2_area_only": 0.46809210970973125,
+      "r2_both": 0.8356040827868099,
+      "area_adds_after_home": 0.08919517572462943,
+      "home_adds_after_area": 0.3675119730770786,
+      "shapley_home": 0.5569604400696295,
+      "shapley_area": 0.27864364271718034
+    }
+  },
+  "multilevel": {
+    "between_area_var": 0.08987851103009098,
+    "within_area_var": 0.06004851719593065,
+    "icc": 0.5994817084921815
+  },
+  "submarkets": {
+    "k": 3,
+    "silhouette": {
+      "2": 0.560331506257109,
+      "3": 0.527671059047424,
+      "4": 0.3088238388347543,
+      "5": 0.2803743192432392,
+      "6": 0.25804347085300217
+    },
+    "pca_variance": [
+      0.843482591171211,
+      0.10324527940555661,
+      0.04076591938241481,
+      0.012506210040817534
+    ]
+  }
+}
