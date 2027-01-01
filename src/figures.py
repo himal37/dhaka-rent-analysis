@@ -48,7 +48,7 @@ def variance():
         left += share
     ax.set(xlim=(0, 1), ylim=(-0.95, 0.35))
     ax.axis("off")
-    finish(fig, "Area explains about 40% of the differences in Dhaka rents",
+    finish(fig, "Share of rent variation explained by home and area",
            "Share of variation in log rent, averaged over the order in which each part is added", "variance.png", 0.74)
 
 
@@ -66,7 +66,7 @@ def premiums():
     ax.xaxis.set_major_formatter(lambda x, _: f"{x:+.0f}%" if x else "0")
     ax.set_xlim(-45, 175)
     ax.grid(axis="y", visible=False)
-    finish(fig, "Gulshan, Banani and Baridhara cost over twice the average",
+    finish(fig, "Rent gap of each area from the average listing",
            "Homes of the same size and rooms, areas with 30 or more listings. Lines show 95% confidence intervals", "area_premiums.png", 0.91)
 
 
@@ -84,7 +84,7 @@ def affordability():
     ax.set(ylim=(0, 100), xlabel="Monthly household income (thousand taka)", ylabel="Listings within 30% of income")
     ax.yaxis.set_major_formatter(lambda v, _: f"{v:.0f}%")
     ax.legend(loc="lower right")
-    finish(fig, "An average urban income can afford about 1 in 8 listed homes",
+    finish(fig, "Share of listed homes affordable at each income",
            "Share of listings with rent at or below 30% of income", "affordability.png")
 
 
@@ -104,8 +104,8 @@ def prediction():
     ax.xaxis.set_major_formatter(lambda v, _: f"{v:.0f}%")
     ax.grid(axis="y", visible=False)
     ax.legend(loc="lower left", ncols=1)
-    finish(fig, "Prediction looks best when repeated adverts are left in",
-           "Error of three models under five tests, from easiest to hardest", "prediction.png")
+    finish(fig, "Prediction error under five tests",
+           "Three models, from the easiest test (repeated adverts left in) to the hardest", "prediction.png")
 
 
 def submarkets():
@@ -126,7 +126,7 @@ def submarkets():
     ax.set(xlabel="Median home size (sq ft)", ylabel="Rent gap for the same home", ylim=(-45, 155), xlim=(450, 2950))
     ax.yaxis.set_major_formatter(lambda v, _: f"{v:+.0f}%" if v else "0")
     ax.legend(loc="upper left")
-    finish(fig, "Listed homes fall into three rough submarkets",
+    finish(fig, "Three submarkets of listed homes",
            "Areas grouped by k-means on price gap, home size and rent spread", "submarkets.png", 0.88)
 
 
@@ -168,7 +168,7 @@ def rent_map():
     ax.set(xlim=(x0 - 5500, x1 + 800), ylim=(y0 - 300, y1 + 300))
     ax.set_aspect("equal")
     ax.axis("off")
-    finish(fig, "Dhaka's rent premium sits in one part of the city",
+    finish(fig, "Rent gap by thana",
            "Asking rent compared with the average listing, by thana (2011 boundaries)", "rent_map.png", 0.93,
            NOTE + ". Boundaries: U.S. Census Bureau (CC BY). Gulshan includes Banani and Baridhara.")
 
@@ -189,7 +189,7 @@ def affordability_heatmap():
     ax.invert_yaxis()
     ax.grid(False)
     ax.spines[:].set_visible(False)
-    finish(fig, "Even Tk 150,000 a month opens almost nothing in Gulshan",
+    finish(fig, "Affordable listings by area and income",
            "Share of each area's listings with rent at or below 30% of income", "affordability_heatmap.png", 0.92)
 
 
@@ -211,7 +211,7 @@ def size_and_rent():
     for h in ax.legend(loc="upper left").legend_handles:
         h.set_alpha(1)
         h.set_sizes([40])
-    finish(fig, "Bigger homes cost more, but the area sets the level",
+    finish(fig, "Asking rent by size and area",
            f"Each dot is one of {len(d):,} listings. Lines show the trend in each group", "size_and_rent.png", 0.88)
 
 

@@ -1,4 +1,4 @@
-"""How much of Dhaka's asking rent is size, and how much is location?
+"""Split Dhaka's asking rent into the parts explained by the home and by location.
 
 Fits hedonic, quantile, multilevel and machine learning models to the cleaned
 listings, groups areas into submarkets, and measures affordability.
@@ -25,7 +25,7 @@ from map_units import assign_units
 RESULTS = ROOT / "results"
 SEED = 42
 N_GROUPS = 3  # two groups score slightly higher, but three separate the middle tier
-MIN_ADS = 30  # smallest area we report on its own
+MIN_ADS = 30  # smallest area reported on its own
 MIN_MAP_ADS = 15  # smallest thana coloured on the map
 STANDARD = {"sqft": 1200, "beds": 3, "baths": 2}
 INCOMES = [20_000, 30_000, 45_757, 60_000, 80_000, 100_000, 150_000]
